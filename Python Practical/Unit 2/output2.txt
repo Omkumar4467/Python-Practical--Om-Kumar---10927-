@@ -1,0 +1,30 @@
+1. Fibonacci
+2. Factorial
+3. Recursive List Sum
+4. Binary Search
+5. Function Arguments
+6. Data Pipeline
+7. Exit
+Enter choice: 2
+Enter number: 98
+Factorial: 9426890448883247745626185743057242473809693764078951663494238777294707070023223798882976159207729119823605850588608460429412647567360000000000000000000000
+
+1. Fibonacci
+2. Factorial
+3. Recursive List Sum
+4. Binary Search
+5. Function Arguments
+6. Data Pipeline
+7. Exit
+Enter choice: 3
+Enter numbers: 499
+Sum: 499
+
+1. Fibonacci
+2. Factorial
+3. Recursive List Sum
+4. Binary Search
+5. Function Arguments
+6. Data Pipeline
+7. Exit
+Enter choice: 7

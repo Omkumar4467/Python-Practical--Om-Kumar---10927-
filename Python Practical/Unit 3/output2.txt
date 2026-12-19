@@ -1,0 +1,36 @@
+Enter number of employees: 2
+
+1. Full Time
+2. Part Time
+3. Intern
+Enter employee type: 2
+Enter ID: 1003
+Enter Name: Om
+Enter Department: cse 
+Hourly Rate: 6
+Hours Worked: 6
+
+1. Full Time
+2. Part Time
+3. Intern
+Enter employee type: 1
+Enter ID: 1002
+Enter Name: piyush
+Enter Department: cse
+Base Salary: 10000000
+HRA: 1000000
+DA: 300000
+Bonus: 100000
+
+--- MONTHLY PAYROLL REPORT ---
+ID: 1003
+Name: Om
+Department: cse
+Salary: 36.0
+------------------
+ID: 1002
+Name: piyush
+Department: cse
+Salary: 11400000.0
+------------------
+Total Monthly Expenditure: 11400036.0
